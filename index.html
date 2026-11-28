@@ -1,0 +1,508 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Find Your Home GenSan</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <!-- Header & Navigation -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#home" class="brand" data-page="home" aria-label="Find Your Home GenSan Home">
+        <span class="brand-icon">
+          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="M3.5 10.6 12 3.75l8.5 6.85v9.15h-17V10.6Z" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" />
+            <path d="M9 19.75v-6.5h6v6.5" stroke="currentColor" stroke-width="1.7" />
+          </svg>
+        </span>
+        <span class="brand-text">
+          FIND YOUR HOME
+          <span class="brand-sub">GENSAN</span>
+        </span>
+      </a>
+
+      <nav class="desktop-nav" aria-label="Main navigation">
+        <a href="#home" class="nav-link active" data-page="home">Home</a>
+        <a href="#houses" class="nav-link" data-page="houses">Houses</a>
+        <a href="#apartments" class="nav-link" data-page="apartments">Apartments</a>
+        <a href="#lots" class="nav-link" data-page="lots">Lots</a>
+        <a href="#about" class="nav-link" data-page="about">About</a>
+        <a href="#contact" class="nav-link" data-page="contact">Contact</a>
+      </nav>
+
+      <button type="button" id="menu-toggle" class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+
+    <nav id="mobile-nav" class="mobile-nav" aria-label="Mobile navigation">
+      <div class="container mobile-nav-links">
+        <a href="#home" class="mobile-link active" data-page="home">Home</a>
+        <a href="#houses" class="mobile-link" data-page="houses">Houses</a>
+        <a href="#apartments" class="mobile-link" data-page="apartments">Apartments</a>
+        <a href="#lots" class="mobile-link" data-page="lots">Lots</a>
+        <a href="#about" class="mobile-link" data-page="about">About</a>
+        <a href="#contact" class="mobile-link" data-page="contact">Contact</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <!-- ==================== HOME VIEW ==================== -->
+    <section id="view-home" class="page-view active">
+      <div class="hero">
+        <div class="hero-grid">
+          <div class="hero-content">
+            <div class="hero-inner">
+              <div class="hero-eyebrow">
+                <span class="eyebrow-line"></span>
+                Live well in GenSan
+              </div>
+              <h1 class="hero-title">Find your perfect home in GenSan.</h1>
+              <p class="hero-subtitle">
+                Houses, apartments, and lots for sale or rent—all in one trusted place.
+              </p>
+              <button type="button" id="browse-btn" class="primary-button">
+                Browse properties
+                <svg class="icon-sm" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                  <path d="M5 12h14M14 7l5 5-5 5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </button>
+
+              <!-- Search Bar -->
+              <form id="hero-search-form" class="search-bar">
+                <label class="filter-field">
+                  <span>Property type</span>
+                  <select id="filter-type">
+                    <option value="all">All Properties</option>
+                    <option value="house">House</option>
+                    <option value="apartment">Apartment</option>
+                    <option value="lot">Lot</option>
+                  </select>
+                </label>
+
+                <label class="filter-field">
+                  <span>Listing type</span>
+                  <select id="filter-status">
+                    <option value="all">All Listings</option>
+                    <option value="For Sale">For Sale</option>
+                    <option value="For Rent">For Rent</option>
+                  </select>
+                </label>
+
+                <label class="filter-field">
+                  <span>Location</span>
+                  <select id="filter-location">
+                    <option value="all">General Santos City</option>
+                    <option value="Lagao">Lagao</option>
+                    <option value="City Heights">City Heights</option>
+                    <option value="Dadiangas">Dadiangas</option>
+                    <option value="Fatima">Fatima</option>
+                    <option value="San Isidro">San Isidro</option>
+                    <option value="Apopong">Apopong</option>
+                    <option value="Mabuhay">Mabuhay</option>
+                    <option value="Calumpang">Calumpang</option>
+                  </select>
+                </label>
+
+                <button type="submit" class="search-submit" aria-label="Search properties">
+                  <svg class="icon-md" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                    <circle cx="11" cy="11" r="6.5" stroke="currentColor" stroke-width="1.8" />
+                    <path d="m16 16 4 4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" />
+                  </svg>
+                </button>
+              </form>
+            </div>
+          </div>
+
+          <div class="hero-media">
+            <!-- REPLACE HERO IMAGE HERE -->
+            <img src="images/hero-house.jpg" alt="Modern two-storey home in General Santos City" class="hero-img" />
+            <div class="hero-overlay"></div>
+            <div class="hero-caption">
+              <p class="hero-caption-label">Featured home</p>
+              <p class="hero-caption-loc">City Heights, General Santos</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Featured Properties Section -->
+      <div id="featured-section" class="section">
+        <div class="container">
+          <div class="section-header">
+            <div>
+              <p class="section-eyebrow">Curated for you</p>
+              <h2 class="section-title" id="home-grid-heading">Featured properties</h2>
+            </div>
+            <button type="button" id="reset-home-filters" class="link-button hidden">
+              Reset filters
+            </button>
+          </div>
+
+          <div id="home-property-grid" class="property-grid"></div>
+        </div>
+      </div>
+
+      <!-- Highlights Strip -->
+      <div class="highlights-strip">
+        <div class="container highlights-grid">
+          <div class="highlight-item">
+            <span class="highlight-icon">
+              <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <path d="M7 3.5h10v17H7z" stroke="currentColor" stroke-width="1.6" />
+                <path d="M10 8h4M10 12h4M10 16h2.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" />
+              </svg>
+            </span>
+            <div>
+              <h3>Property details</h3>
+              <p>Clear and complete listing information</p>
+            </div>
+          </div>
+
+          <div class="highlight-item">
+            <span class="highlight-icon">
+              <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <path d="M4 6.5h16v11H4z" stroke="currentColor" stroke-width="1.6" />
+                <circle cx="12" cy="12" r="2.5" stroke="currentColor" stroke-width="1.6" />
+                <path d="M7 9.5h.01M17 14.5h.01" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" />
+              </svg>
+            </span>
+            <div>
+              <h3>Transparent prices</h3>
+              <p>Straightforward pricing with no surprises</p>
+            </div>
+          </div>
+
+          <div class="highlight-item">
+            <span class="highlight-icon">
+              <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <path d="M5 4.5h14v11H9l-4 4v-15Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" />
+                <path d="M9 9h6M9 12h4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" />
+              </svg>
+            </span>
+            <div>
+              <h3>Direct contact</h3>
+              <p>Connect directly with property owners</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== HOUSES VIEW ==================== -->
+    <section id="view-houses" class="page-view">
+      <div class="page-banner">
+        <div class="container">
+          <p class="section-eyebrow">Residential Homes</p>
+          <h1 class="page-title">Houses in GenSan</h1>
+          <p class="page-desc">Browse bungalow and two-storey houses available for sale or rent across General Santos City.</p>
+        </div>
+      </div>
+
+      <div class="section">
+        <div class="container">
+          <div class="filter-bar">
+            <div class="pill-group" data-filter-group="house-subtype">
+              <button type="button" class="filter-pill active" data-value="all">All Houses</button>
+              <button type="button" class="filter-pill" data-value="Bungalow">Bungalow Houses</button>
+              <button type="button" class="filter-pill" data-value="Two-Storey">Two-Storey Houses</button>
+            </div>
+            <div class="pill-group" data-filter-group="house-status">
+              <button type="button" class="filter-pill active" data-value="all">All</button>
+              <button type="button" class="filter-pill" data-value="For Sale">For Sale</button>
+              <button type="button" class="filter-pill" data-value="For Rent">For Rent</button>
+            </div>
+          </div>
+          <div id="houses-grid" class="property-grid"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== APARTMENTS VIEW ==================== -->
+    <section id="view-apartments" class="page-view">
+      <div class="page-banner">
+        <div class="container">
+          <p class="section-eyebrow">Available Units</p>
+          <h1 class="page-title">Apartments in GenSan</h1>
+          <p class="page-desc">Convenient apartment units for students, professionals, and families near schools and city hubs.</p>
+        </div>
+      </div>
+
+      <div class="section">
+        <div class="container">
+          <div class="filter-bar">
+            <div class="pill-group" data-filter-group="apartment-status">
+              <button type="button" class="filter-pill active" data-value="all">All Units</button>
+              <button type="button" class="filter-pill" data-value="For Rent">For Rent</button>
+              <button type="button" class="filter-pill" data-value="For Sale">For Sale</button>
+            </div>
+          </div>
+          <div id="apartments-grid" class="property-grid"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== LOTS VIEW ==================== -->
+    <section id="view-lots" class="page-view">
+      <div class="page-banner">
+        <div class="container">
+          <p class="section-eyebrow">Land &amp; Real Estate</p>
+          <h1 class="page-title">Lots in GenSan</h1>
+          <p class="page-desc">Compare residential and commercial lots by lot size, price, and barangay location.</p>
+        </div>
+      </div>
+
+      <div class="section">
+        <div class="container">
+          <div class="filter-bar">
+            <div class="pill-group" data-filter-group="lot-status">
+              <button type="button" class="filter-pill active" data-value="all">All Lots</button>
+              <button type="button" class="filter-pill" data-value="For Sale">For Sale</button>
+              <button type="button" class="filter-pill" data-value="For Rent">For Rent</button>
+            </div>
+          </div>
+          <div id="lots-grid" class="property-grid"></div>
+
+          <div class="map-box">
+            <div class="map-header">
+              <div>
+                <p class="section-eyebrow">Area Overview</p>
+                <h2 class="map-title">General Santos City Location Map</h2>
+              </div>
+              <p class="map-note">Explore key barangays including Lagao, City Heights, Dadiangas, Fatima, Mabuhay, and Calumpang.</p>
+            </div>
+            <iframe
+              title="General Santos City Map"
+              class="map-frame"
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+              src="https://www.openstreetmap.org/export/embed.html?bbox=125.1000%2C6.0700%2C125.2300%2C6.1650&layer=mapnik"
+            ></iframe>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== ABOUT VIEW ==================== -->
+    <section id="view-about" class="page-view">
+      <div class="page-banner">
+        <div class="container">
+          <p class="section-eyebrow">Our Purpose</p>
+          <h1 class="page-title">About Find Your Home GenSan</h1>
+          <p class="page-desc">Making property searching in General Santos City simple, transparent, and organized in one place.</p>
+        </div>
+      </div>
+
+      <div class="section">
+        <div class="container about-grid">
+          <div class="about-card">
+            <span class="brand-icon large">
+              <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <path d="M3.5 10.6 12 3.75l8.5 6.85v9.15h-17V10.6Z" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" />
+                <path d="M9 19.75v-6.5h6v6.5" stroke="currentColor" stroke-width="1.7" />
+              </svg>
+            </span>
+            <h2>Who We Help</h2>
+            <p>
+              Find Your Home GenSan is built for everyone searching for a place in General Santos City—including families looking for bungalow or two-storey houses, students and workers needing accessible apartments, and buyers comparing available lots.
+            </p>
+            <p>
+              Instead of scrolling through scattered posts without prices or locations, visitors can browse verified property photos, transparent pricing, barangay details, and direct contact information in one organized website.
+            </p>
+          </div>
+
+          <div class="about-steps">
+            <div class="step-card">
+              <span class="step-num">01</span>
+              <div>
+                <h3>Browse Categories</h3>
+                <p>Explore dedicated sections for Houses, Apartments, and Lots with clear For Sale or For Rent badges.</p>
+              </div>
+            </div>
+            <div class="step-card">
+              <span class="step-num">02</span>
+              <div>
+                <h3>Compare Details &amp; Prices</h3>
+                <p>Check photos, floor areas, lot sizes, prices in PHP, and exact GenSan locations side by side.</p>
+              </div>
+            </div>
+            <div class="step-card">
+              <span class="step-num">03</span>
+              <div>
+                <h3>Inquire Directly</h3>
+                <p>Send a message or reach out via phone and email to schedule a viewing or ask questions.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== CONTACT VIEW ==================== -->
+    <section id="view-contact" class="page-view">
+      <div class="page-banner">
+        <div class="container">
+          <p class="section-eyebrow">Get In Touch</p>
+          <h1 class="page-title">Contact Us</h1>
+          <p class="page-desc">Have a question about a house, apartment, or lot in GenSan? Send us a message below.</p>
+        </div>
+      </div>
+
+      <div class="section">
+        <div class="container contact-grid">
+          <div class="contact-info">
+            <h2>Contact Information</h2>
+            <p class="contact-lead">Reach out to our team for property inquiries, viewing schedules, or listing submissions.</p>
+
+            <div class="contact-list">
+              <div class="contact-row">
+                <span class="contact-label">Phone</span>
+                <p>+63 917 123 4567</p>
+              </div>
+              <div class="contact-row">
+                <span class="contact-label">Email</span>
+                <p>hello@findyourhomegensan.ph</p>
+              </div>
+              <div class="contact-row">
+                <span class="contact-label">Location</span>
+                <p>General Santos City, South Cotabato, Philippines</p>
+              </div>
+              <div class="contact-row">
+                <span class="contact-label">Office Hours</span>
+                <p>Monday – Saturday, 8:00 AM – 6:00 PM</p>
+              </div>
+            </div>
+          </div>
+
+          <form id="contact-form" class="contact-form">
+            <h2>Send an Inquiry</h2>
+
+            <div class="form-group">
+              <label for="inquiry-name">Full Name</label>
+              <input type="text" id="inquiry-name" required placeholder="Juan Dela Cruz" />
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="inquiry-email">Email Address</label>
+                <input type="email" id="inquiry-email" required placeholder="juan@email.com" />
+              </div>
+              <div class="form-group">
+                <label for="inquiry-phone">Phone Number</label>
+                <input type="tel" id="inquiry-phone" placeholder="+63 9XX XXX XXXX" />
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="inquiry-property">Property of Interest</label>
+              <input type="text" id="inquiry-property" placeholder="e.g., Bungalow House - Lagao" />
+            </div>
+
+            <div class="form-group">
+              <label for="inquiry-message">Message</label>
+              <textarea id="inquiry-message" rows="4" required placeholder="I would like to ask about availability and viewing schedules..."></textarea>
+            </div>
+
+            <button type="submit" class="primary-button">Send Inquiry</button>
+            <p id="form-feedback" class="form-feedback hidden" role="status"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Property Details Modal -->
+  <div id="property-modal" class="modal hidden" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-backdrop" id="modal-backdrop"></div>
+    <div class="modal-content">
+      <button type="button" id="modal-close" class="modal-close" aria-label="Close modal">&times;</button>
+      <div class="modal-grid">
+        <div class="modal-media">
+          <img id="modal-image" src="" alt="" />
+          <span id="modal-badge" class="badge"></span>
+        </div>
+        <div class="modal-body">
+          <p id="modal-category" class="section-eyebrow"></p>
+          <h2 id="modal-title" class="modal-title"></h2>
+          <p id="modal-price" class="modal-price"></p>
+          <p id="modal-location" class="modal-location"></p>
+          <p id="modal-specs" class="modal-specs"></p>
+          <p id="modal-description" class="modal-description"></p>
+          <div class="modal-contact-box">
+            <span class="contact-label">Direct Contact</span>
+            <p id="modal-contact"></p>
+          </div>
+          <button type="button" id="modal-inquire-btn" class="primary-button full-width">
+            Inquire About This Property
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-brand">
+            <span class="footer-icon">
+              <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <path d="M3.5 10.6 12 3.75l8.5 6.85v9.15h-17V10.6Z" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" />
+                <path d="M9 19.75v-6.5h6v6.5" stroke="currentColor" stroke-width="1.7" />
+              </svg>
+            </span>
+            <p class="footer-brand-text">FIND YOUR HOME<br /><span>GENSAN</span></p>
+          </div>
+          <p class="footer-tagline">
+            Your trusted local platform for finding houses, apartments, and lots in General Santos City.
+          </p>
+        </div>
+
+        <div>
+          <h3 class="footer-heading">Quick links</h3>
+          <div class="footer-links">
+            <a href="#houses" data-page="houses">Houses</a>
+            <a href="#apartments" data-page="apartments">Apartments</a>
+            <a href="#lots" data-page="lots">Lots</a>
+            <a href="#about" data-page="about">About us</a>
+            <a href="#contact" data-page="contact">Contact us</a>
+          </div>
+        </div>
+
+        <div>
+          <h3 class="footer-heading">Get in touch</h3>
+          <div class="footer-info">
+            <p>+63 917 123 4567</p>
+            <p>hello@findyourhomegensan.ph</p>
+            <p>General Santos City, Philippines</p>
+          </div>
+        </div>
+
+        <div>
+          <h3 class="footer-heading">Follow us</h3>
+          <div class="social-links">
+            <a href="#contact" data-page="contact" aria-label="Facebook">FB</a>
+            <a href="#contact" data-page="contact" aria-label="Instagram">IG</a>
+            <a href="#contact" data-page="contact" aria-label="LinkedIn">IN</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2026 Find Your Home GenSan. All rights reserved.</p>
+        <p>Built for General Santos City</p>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
