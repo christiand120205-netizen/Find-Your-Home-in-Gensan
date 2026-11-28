@@ -103,6 +103,23 @@ button {
   gap: 0.75rem;
 }
 
+/* ==================== LOGO STYLES ==================== */
+.brand-logo-img {
+  height: 58px; /* Fits perfectly inside the 78px header */
+  width: auto;
+  object-fit: contain;
+}
+
+.footer-logo-img {
+  height: 75px; /* Slightly larger for the footer */
+  width: auto;
+  object-fit: contain;
+  background-color: white; /* Adds a white background so the logo is visible on the dark footer */
+  padding: 8px;
+  border-radius: var(--radius);
+}
+/* ======================================================= */
+
 .brand-icon {
   display: flex;
   align-items: center;
@@ -128,22 +145,6 @@ button {
 
 .brand:hover .brand-icon {
   transform: translateY(-2px);
-}
-
-.brand-text {
-  font-size: 13px;
-  font-weight: 800;
-  line-height: 1.05;
-  letter-spacing: 0.14em;
-}
-
-.brand-sub {
-  display: block;
-  margin-top: 4px;
-  font-size: 11px;
-  font-weight: 600;
-  letter-spacing: 0.3em;
-  color: #607b96;
 }
 
 .desktop-nav {
@@ -1024,33 +1025,6 @@ button {
   display: flex;
   align-items: center;
   gap: 0.75rem;
-}
-
-.footer-icon {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  width: 40px;
-  height: 40px;
-  border: 1px solid rgba(255, 255, 255, 0.25);
-}
-
-.footer-icon svg {
-  width: 22px;
-  height: 22px;
-}
-
-.footer-brand-text {
-  font-size: 0.85rem;
-  font-weight: 700;
-  line-height: 1.15;
-  letter-spacing: 0.13em;
-}
-
-.footer-brand-text span {
-  font-size: 11px;
-  letter-spacing: 0.3em;
-  color: #9fb5c8;
 }
 
 .footer-tagline {
