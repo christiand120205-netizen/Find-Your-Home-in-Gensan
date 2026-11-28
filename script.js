@@ -1,6 +1,11 @@
 // =========================================================
 // PROPERTY DATA — EDIT YOUR LISTINGS & IMAGE PATHS HERE
 // =========================================================
+// 📸 IMAGE GUIDE: 
+// 1. Upload your property photos into the 'images' folder on GitHub.
+// 2. Rename the photos exactly as shown below (e.g., 'bungalow-1.jpg').
+// 3. If the photo doesn't load, a placeholder graphic will show up automatically.
+
 const properties = [
   {
     id: 1,
@@ -13,7 +18,7 @@ const properties = [
     barangay: 'Lagao',
     specs: '3 Beds · 2 Baths · 120 m²',
     featured: true,
-    image: 'images/bungalow-1.jpg',
+    image: 'images/bungalow-1.jpg', // 👈 Make sure this exact file is in your images folder
     description:
       'Clean single-storey bungalow in a quiet Lagao subdivision with a fenced yard, carport, and easy access to schools and malls.',
     contact: 'Maria Santos · +63 917 210 4412',
@@ -29,7 +34,7 @@ const properties = [
     barangay: 'City Heights',
     specs: '4 Beds · 3 Baths · 180 m²',
     featured: true,
-    image: 'images/two-storey-1.jpg',
+    image: 'images/two-storey-1.jpg', // 👈 Make sure this exact file is in your images folder
     description:
       'Spacious minimalist two-storey home featuring an open living and dining area, balcony, and two-car garage.',
     contact: 'Carlo Mendoza · +63 918 552 9011',
@@ -45,7 +50,7 @@ const properties = [
     barangay: 'Dadiangas',
     specs: '2 Beds · 1 Bath · 68 m²',
     featured: true,
-    image: 'images/apartment-1.jpg',
+    image: 'images/apartment-1.jpg', // 👈 Make sure this exact file is in your images folder
     description:
       'Bright, newly finished apartment unit close to downtown GenSan commercial areas, with own electric and water sub-meters.',
     contact: 'Elena Cruz · +63 917 884 3320',
@@ -61,7 +66,7 @@ const properties = [
     barangay: 'Apopong',
     specs: '2 Beds · 1 Bath · 85 m²',
     featured: false,
-    image: 'images/bungalow-2.jpg',
+    image: 'images/bungalow-2.jpg', // 👈 Make sure this exact file is in your images folder
     description:
       'Well-maintained bungalow house for rent with tiled flooring, kitchen cabinets, and concrete perimeter fence.',
     contact: 'Ramon Reyes · +63 927 441 7822',
@@ -77,7 +82,7 @@ const properties = [
     barangay: 'San Isidro',
     specs: '3 Beds · 2 Baths · 150 m²',
     featured: false,
-    image: 'images/two-storey-2.jpg',
+    image: 'images/two-storey-2.jpg', // 👈 Make sure this exact file is in your images folder
     description:
       'Move-in ready two-storey unit in San Isidro near groceries and main transport routes, ideal for growing families.',
     contact: 'Carlo Mendoza · +63 918 552 9011',
@@ -93,7 +98,7 @@ const properties = [
     barangay: 'Fatima',
     specs: '1 Bed · 1 Bath · 36 m²',
     featured: false,
-    image: 'images/apartment-2.jpg',
+    image: 'images/apartment-2.jpg', // 👈 Make sure this exact file is in your images folder
     description:
       'Clean and secure one-bedroom apartment with gated parking and strong fiber internet coverage.',
     contact: 'Elena Cruz · +63 917 884 3320',
@@ -109,7 +114,7 @@ const properties = [
     barangay: 'Mabuhay',
     specs: 'Lot Size: 200 m² · Clean Title',
     featured: false,
-    image: 'images/lot-1.jpg',
+    image: 'images/lot-1.jpg', // 👈 Make sure this exact file is in your images folder
     description:
       'Flat, flood-free residential lot along a cemented barangay road in Mabuhay with ready access to water and power lines.',
     contact: 'Jose Villanueva · +63 917 603 1189',
@@ -125,7 +130,7 @@ const properties = [
     barangay: 'Calumpang',
     specs: 'Lot Size: 350 m² · Corner Lot',
     featured: false,
-    image: 'images/lot-2.jpg',
+    image: 'images/lot-2.jpg', // 👈 Make sure this exact file is in your images folder
     description:
       'Accessible corner lot near the Calumpang main road, suitable for small business operations, parking, or warehouse leasing.',
     contact: 'Jose Villanueva · +63 917 603 1189',
